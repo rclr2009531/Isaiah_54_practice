@@ -1,0 +1,6 @@
+{
+  "name": "以賽亞書 54 章・聖經希伯來文朗讀手札",
+  "description": "BHS 版本以賽亞書第五十四章聖經希伯來文朗讀與純繁體中文文法解析練習工具，支援 Mechon Mamre 傳統賽法迪發音、單字點讀、單節循環與語速微調。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

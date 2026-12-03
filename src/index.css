@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --bg-parchment: #fbf8f1;
+  --bg-vellum: #f4ede0;
+  --bg-vellum-deep: #ece3d2;
+  --ink-primary: #1e1916;
+  --ink-secondary: #5c5146;
+  --ink-muted: #786c5f;
+  --border-hairline: #ddd2be;
+  --accent-lapis: #1f3a5f;
+  --accent-lapis-soft: #e6edf5;
+  --accent-crimson: #8e2e1d;
+  --accent-crimson-soft: #f6e7e3;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--bg-parchment);
+    color: var(--ink-primary);
+    font-family: 'Noto Serif TC', Georgia, serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--bg-parchment);
+    color: var(--ink-primary);
+    background-image:
+      radial-gradient(at 15% 10%, rgba(214, 198, 170, 0.22) 0px, transparent 52%),
+      radial-gradient(at 88% 85%, rgba(196, 178, 148, 0.18) 0px, transparent 48%);
+    background-attachment: fixed;
+  }
+}
+
+.font-hebrew {
+  font-family: 'Noto Serif Hebrew', 'SBL Hebrew', 'Ezra SIL', 'Times New Roman', serif;
+  font-feature-settings: 'mark' 1, 'mkmk' 1, 'ccmp' 1;
+}
+
+.font-serif-tc {
+  font-family: 'Noto Serif TC', Georgia, serif;
+}
+
+.font-mono-tabular {
+  font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle archival scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-vellum);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbbda6;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b1a086;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
